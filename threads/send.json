@@ -1,6 +1,14 @@
 {
- "mode": "check",
+ "mode": "post",
  "account": "will",
+ "post": "w1-01-sponge",
  "username": "mulgeon.yueon",
- "at": "2026-12-26T02:59:30Z"
+ "media": [
+  "https://kulpas7777.github.io/insta-cards/will/w1-01-sponge/reel.mp4"
+ ],
+ "params": {
+  "text": "수세미가 유언을 남긴다면 이럴 거예요.\n\n\"나 지금 세균 아파트야. 씻어 써도 별 차이 없었대. 그러니까 그냥 보내줘.\"\n\n근거는 2017년 독일 연구예요. 집에서 쓰던 수세미 14개 중 제일 심한 곳이 1㎤에 최대 540억 마리. 연구진 제안은 '예를 들면 매주 교체'였고요. 아팠다는 보고는 아니지만, 석 달 된 수세미를 다시 보게 되는 숫자죠.",
+  "topic_tag": "살림"
+ },
+ "at": "2026-12-26T03:07:14Z"
 }
