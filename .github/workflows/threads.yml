@@ -1,0 +1,22 @@
+name: threads
+on:
+  push:
+    branches: [main]
+    paths: [threads/send.json]
+permissions:
+  contents: read
+jobs:
+  send:
+    # A re-run could post the same thing twice, so only the first attempt does anything.
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: who
+        run: python3 -c "import json,re; a=json.load(open('threads/send.json'))['account']; assert re.fullmatch('[a-z]{2,10}',a); print('name=THREADS_TOKEN_'+a.upper())" >> "$GITHUB_OUTPUT"
+      - run: python3 threads/send.py threads/send.json
+        env:
+          THREADS_TOKEN: ${{ secrets[steps.who.outputs.name] }}
