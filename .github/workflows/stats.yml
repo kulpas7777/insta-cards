@@ -1,0 +1,27 @@
+name: stats
+run-name: stats ${{ inputs.nonce }}
+on:
+  workflow_dispatch:
+    inputs:
+      account: {required: true, type: string}
+      nonce: {required: true, type: string}
+      key: {required: true, type: string}
+permissions:
+  contents: read
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: who
+        env:
+          ACCOUNT: ${{ inputs.account }}
+        run: python3 -c "import os,re; a=os.environ['ACCOUNT']; assert re.fullmatch('[a-z]{2,10}',a); print('name=THREADS_TOKEN_'+a.upper())" >> "$GITHUB_OUTPUT"
+      # This log is public, so the numbers are printed only encrypted to the key of the caller.
+      - run: python3 threads/stats.py
+        env:
+          THREADS_TOKEN: ${{ secrets[steps.who.outputs.name] }}
+          REPLY_KEY: ${{ inputs.key }}
