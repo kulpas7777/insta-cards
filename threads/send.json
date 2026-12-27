@@ -1,14 +1,6 @@
 {
- "mode": "post",
- "account": "will",
- "post": "w1-02-razor",
- "username": "mulgeon.yueon",
- "media": [
-  "https://kulpas7777.github.io/insta-cards/will/w1-02-razor/reel.mp4"
- ],
- "params": {
-  "text": "면도날은 몇 번 쓰고 바꾸세요?\n\n미국피부과학회 기준은 5~7번이에요. 일회용도 똑같고요. 매일 면도한다면 일주일에 한 번꼴로 바꾸는 셈이에요.\n\n하나 더. 욕실 젖은 데 두지 말고 말려서 보관하래요. 세균이 자랄 수 있어서요.",
-  "topic_tag": "면도"
- },
- "at": "2026-12-27T02:59:50Z"
+ "mode": "check",
+ "account": "mom",
+ "username": "eomma.bonaeseyo",
+ "at": "2026-12-27T03:15:41Z"
 }
