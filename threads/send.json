@@ -1,6 +1,14 @@
 {
- "mode": "check",
+ "mode": "post",
  "account": "mom",
+ "post": "w1-02-kakao-font",
  "username": "eomma.bonaeseyo",
- "at": "2026-12-27T03:26:18Z"
+ "media": [
+  "https://kulpas7777.github.io/insta-cards/mom/w1-02-kakao-font/reel.mp4"
+ ],
+ "params": {
+  "text": "부모님 폰 받으면 제일 먼저 카톡 글자 크기부터 봐요.\n\n더보기(점 세 개) > 설정(톱니바퀴) > 화면 > 글자크기. 막대를 끝까지 밀어 드리면 \"어머 이게 되네\" 하세요.\n\n폰 글자를 키워도 카톡은 따로라서, 이미 폰 글자가 큰 분도 한번 확인해 볼 만해요.",
+  "topic_tag": "카카오톡"
+ },
+ "at": "2026-12-27T03:26:57Z"
 }
