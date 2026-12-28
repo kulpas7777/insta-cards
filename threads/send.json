@@ -1,6 +1,14 @@
 {
- "mode": "check",
+ "mode": "post",
  "account": "will",
+ "post": "w1-03-brush",
  "username": "mulgeon.yueon",
- "at": "2026-12-27T03:28:10Z"
+ "media": [
+  "https://kulpas7777.github.io/insta-cards/will/w1-03-brush/reel.mp4"
+ ],
+ "params": {
+  "text": "칫솔에 뚜껑 씌워 두는 분들, 이건 알고 계세요.\n\n미국치과의사협회는 젖은 칫솔을 닫힌 통에 두면 열어 둔 것보다 세균이 더 잘 자란다고 해요. 세워서 말리는 게 낫대요.\n\n교체는 3~4달에 한 번, 솔이 벌어지면 더 빨리. 칫솔 세균으로 탈이 난다는 증거는 없다니 너무 겁낼 필요는 없고요.",
+  "topic_tag": "칫솔"
+ },
+ "at": "2026-12-28T02:08:44Z"
 }
