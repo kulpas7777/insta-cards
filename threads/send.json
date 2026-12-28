@@ -1,6 +1,14 @@
 {
- "mode": "check",
+ "mode": "post",
  "account": "dont",
+ "post": "w1-1-home-gym-reel",
  "username": "saji.maseyo",
- "at": "2026-12-28T06:09:27Z"
+ "media": [
+  "https://kulpas7777.github.io/insta-cards/dont/w1-1-home-gym-reel/reel.mp4"
+ ],
+ "params": {
+  "text": "집에 큰 운동기구 들이기 전에 한 달만 미뤄 보세요.\n\n매트 한 장으로 한 달을 채웠으면 사도 돼요. 못 채웠으면 그 기구는 옷걸이가 됐을 거예요.\n\n기구가 없어서 운동을 못 한 사람은 생각보다 드물어요.",
+  "topic_tag": "홈트"
+ },
+ "at": "2026-12-28T06:14:50Z"
 }
