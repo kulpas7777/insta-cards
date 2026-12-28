@@ -1,6 +1,14 @@
 {
- "mode": "check",
+ "mode": "post",
  "account": "pay",
+ "post": "w1-01-sober-split",
  "username": "eolma.naelkka",
- "at": "2026-12-28T06:35:45Z"
+ "media": [
+  "https://kulpas7777.github.io/insta-cards/pay/w1-01-sober-split/reel.mp4"
+ ],
+ "params": {
+  "text": "콜라 한 잔 마시고 술값까지 N분의 1로 낸 적 있나요.\n\n넷이서 11만 원(안주 6만, 술 4만 8천, 콜라 2천)이 나왔다 치면 똑같이 나눌 때 27,500원, 먹은 만큼만 내면 17,000원. 차이는 10,500원이에요.\n\n총무 입장에선 계산이 귀찮고, 안 마신 사람 입장에선 억울하고. 저는 술값만 빼고 나누는 게 맞다고 봐요.\n\n금액은 예시로 잡은 거예요.",
+  "topic_tag": "더치페이"
+ },
+ "at": "2026-12-28T06:40:21Z"
 }
